@@ -1,1 +1,1 @@
-<a href="https://trello.com/b/PElRnTIa/projet-le-quai-antique">Voir le Kanban</a>
+<a target="_blank" href="https://trello.com/b/PElRnTIa/projet-le-quai-antique">Voir le Kanban</a>
