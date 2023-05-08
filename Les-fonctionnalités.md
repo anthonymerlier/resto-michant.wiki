@@ -68,3 +68,18 @@
 - `id`: clé primaire, auto-increment.
 - `description`: champ texte pour la description du bug.
 - `client_id`: clé étrangère pour l'id du client ayant signalé le bug.
+
+---
+
+Ce qui nous donne le tableau suivant : 
+
+| Tables        | Columns        | 
+|---------------|-------------------| 
+| Restaurants   | - id: Primary key, Auto-increment <br> - name: string <br> - address: string <br> - phone_number: string <br> - email: string <br> - hours: string <br> - max_capacity: integer | 
+| Admins        | - id: Primary key, Auto-increment <br> - restaurant_id: Foreign key to Restaurants table <br> - username: string <br> - password: string |
+| Clients       | - id: Primary key, Auto-increment <br> - name: string <br> - email: string <br> - password: string <br> - food_allergies: string |
+| Reservations  | - id: Primary key, Auto-increment <br> - datetime: datetime <br> - num_people: integer <br> - client_id: Foreign key to Clients table <br> - restaurant_id: Foreign key to Restaurants table <br> - created_at: datetime <br> - updated_at: datetime |
+| Dishes        | - id: Primary key, Auto-increment <br> - name: string <br> - description: string <br> - price: decimal |
+| Menus         | - id: Primary key, Auto-increment <br> - name: string <br> - baseline: string <br> - description: string <br> - price: decimal |
+| Images        | - id: Primary key, Auto-increment <br> - imageable_id: Foreign key (Polymorphic) <br> - imageable_type: string (Polymorphic) <br> - file_name: string <br> - alt_text: string |
+| BugReports    | - id: Primary key, Auto-increment <br> - description: text <br> - client_id: Foreign key to Clients table |
