@@ -18,7 +18,7 @@
 #### Phase 4 : Développement
 
 - Développement Back-end en PHP avec framework Laravel.
-- Développement Front-end en NextJS.
+- Développement Front-end en ReactJS.
 - Intégration des fonctionnalités nécessaires pour l'application web vitrine, y compris la gestion de réservation en temps réel, la gestion de menu et des plats, la visualisation des photos de plats et les informations d'horaires d'ouverture, la création de comptes clients et la gestion d'administrateur et le système de suivi de bugs et de rapport de problèmes pour les clients.
 
 #### Phase 5 : Testing
